@@ -1,0 +1,58 @@
+*{
+	margin: 0;
+	padding: 0;
+}
+#Form{
+	display: flex;
+	justify-content: center;
+	background-color: royalblue;
+}
+#frm{
+	background-color: whitesmoke;
+    margin: 40px;
+    padding: 40px;
+    width: 300px;
+    border-radius: 10px;
+}
+h2{
+	text-align: center;
+}
+#input-group{
+	padding: 8px;
+    display: flex;
+    flex-direction: column;
+}
+label{
+	font-size: 18px;
+    color: black;
+    margin-bottom: 4px;
+}
+input{
+	width: 100%;
+    padding: 5px;
+    border-radius: 10px;
+}
+.error{
+	color: crimson;
+}
+#cus-but{
+	display: flex;
+    justify-content: flex-start;
+    margin-top: 10px;
+}
+button{
+	padding: 6px;
+    width: 80px;
+    background-color: darkorange;
+    border-radius: 10px;
+    cursor: pointer;
+}
+input:focus{
+	outline: none;
+}
+#input-group.success input{
+	border-color: green;
+}
+#input-group.error input{
+	border-color: red;
+}
